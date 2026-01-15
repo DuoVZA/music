@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test 1</title>
+    <!-- REACT -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <!-- BABEL -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+    </style>
+</head>
+
+<body>
+    <div id="portfolio"></div>
+    <script type="text/babel">
+        let photoStyle = {
+            width: "200px",
+            borderRadius: "30px"
+        };
+        let divStyle = {
+            backgroundColor: "#525252",
+            width: "340px",
+            border: "solid 2px black",
+            borderRadius: "50px",
+            color: "white"
+        };
+        let sectionStyle = {
+            textAlign: "center",
+            display: "flex",
+            justifyContent: "center",
+        };
+
+        let div = document.getElementById("portfolio");
+
+        const root = ReactDOM.createRoot(div);
+        root.render(
+            <section style={sectionStyle}>
+                <div style={divStyle}>
+                    <h1>MOZGI</h1>
+                    <img src="mozgi.jpg" alt="photo" style={photoStyle}></img>
+                    <h3>Алексей Потапенко</h3>
+                    <h3>2014</h3>
+                    <h3>Электро-хаус, хип-хоп, этнические мотивы</h3>
+                    <h3></h3>
+                </div>
+            </section>
+        );
+
+    </script>
+</body>
+
+</html>
